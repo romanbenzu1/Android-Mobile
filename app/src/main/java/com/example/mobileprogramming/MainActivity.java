@@ -4,6 +4,8 @@ import android.content.Intent;
 import android.graphics.Color;
 import android.os.Bundle;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.fragment.app.Fragment;
+import androidx.fragment.app.FragmentManager;
 
 import android.view.View;
 import android.widget.Button;
@@ -61,13 +63,57 @@ public class MainActivity extends AppCompatActivity {
     TextView textView;
 
 
+
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 //        mainLayout = findViewById(R.id.mainLayout);
+        FragmentManager fragmentManager = getSupportFragmentManager();
 
-        getSupportFragmentManager().beginTransaction().replace(R.id.fragmentContainer, new MessageFragment()).commit();
+
+
+    //    getSupportFragmentManager().beginTransaction().replace(R.id.fragmentContainer, new MessageFragment()).commit();
+        Button btnn1 =findViewById(R.id.btn1);
+        Button btnn2 =findViewById(R.id.btn2);
+
+        btnn1.setOnClickListener(v -> replaceFragment(new FragmMess1()));
+        btnn2.setOnClickListener(v -> replaceFragment(new FragmMess2()));
+
+
+
+//        btnn1.setOnClickListener(new View.OnClickListener() {
+//            @Override
+//            public void onClick(View view) {
+//
+//                fragmentManager.beginTransaction()
+//                        .replace(R.id.fragmentContainerView2, FragmMess1.class, null)
+//                        .setReorderingAllowed(true)
+//                        .addToBackStack("name")   // name can be null
+//                        .commit();
+//
+//            }
+//        });
+//        btnn2.setOnClickListener(new View.OnClickListener() {
+//            @Override
+//            public void onClick(View view) {
+//
+//                fragmentManager.beginTransaction()
+//                        .replace(R.id.fragmentContainerView2, FragmMess2.class, null)
+//                        .setReorderingAllowed(true)
+//                        .addToBackStack("name")   // name can be null
+//                        .commit();
+//
+//            }
+//        });
+
+
+        //private void  loadFragment( Fragment fragment){
+        //getSupportFragmentManager().beingTransaction()
+        // .replace(R.id.fragmentcontainer, fragment). comit();
+
+        }
 
 
 //        toggleButton = findViewById(R.id.togglebutton);
@@ -83,9 +129,17 @@ public class MainActivity extends AppCompatActivity {
 //                textView.setTextColor(getResources().getColor(android.R.color.black));
 //            }
 //        });
-    }
 
-        //bw = findViewById(R.id.bw);
+private void replaceFragment(Fragment fragment) {
+    getSupportFragmentManager().beginTransaction()
+            .replace(R.id.fragmentContainerView2, fragment)
+            .addToBackStack(null)
+            .commit();
+}
+}
+
+
+//bw = findViewById(R.id.bw);
 
 
 //        checkBtn = findViewById(R.id.marksbutton);
@@ -150,7 +204,7 @@ public class MainActivity extends AppCompatActivity {
 
 
 
-    }
+    //}
 
 
 
