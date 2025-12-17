@@ -1,15 +1,20 @@
 package com.example.mobileprogramming;
 
+import android.annotation.SuppressLint;
 import android.content.Intent;
 import android.graphics.Color;
 import android.os.Bundle;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentManager;
+import androidx.recyclerview.widget.RecyclerView;
 
 import android.view.View;
+import android.widget.ArrayAdapter;
 import android.widget.Button;
 import android.widget.EditText;
+import android.widget.GridView;
+import android.widget.ListView;
 import android.widget.TextView;
 import android.widget.Toast;
 import android.widget.LinearLayout;
@@ -57,29 +62,77 @@ public class MainActivity extends AppCompatActivity {
 //    Button checkBtn;
 
     //EditText textV;
-    Button btnCheck,bw;
-    LinearLayout mainLayout;
-    ToggleButton toggleButton;
-    TextView textView;
+//    Button btnCheck,bw;
+//    LinearLayout mainLayout;
+//    ToggleButton toggleButton;
+//    TextView textView;
+    //ListView listView;
+    //GridView gridView;
+      RecyclerView recyclerView;
 
 
-
-
+    String[] titles = {"first", "second","third","fourth"};
+    String[] descriptions = {"firstDesc", "secondDesc","thirdDesc","fourthDesc"};
+    @SuppressLint("MissingInflatedId")
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
+
+        //listView = findViewById(R.id.listview);
+       // gridView  = findViewById(R.id.gridview);
+
+
+        recyclerView = findViewById(R.id.recyclerView);
+
+
+//        String[] countries = {"Nepal", "India","China","USA"};
+
+
+
+        RecyclerAdapter adapter= new RecyclerAdapter( this,titles, descriptions);
+
+
+
+
+//        ArrayAdapter<String> adapter = new ArrayAdapter<>(
+//                this, android.R.layout.simple_list_item_1, countries
+//
+//        );
+//        gridView .setAdapter(adapter);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 //        mainLayout = findViewById(R.id.mainLayout);
-        FragmentManager fragmentManager = getSupportFragmentManager();
+//        FragmentManager fragmentManager = getSupportFragmentManager();
 
 
 
     //    getSupportFragmentManager().beginTransaction().replace(R.id.fragmentContainer, new MessageFragment()).commit();
-        Button btnn1 =findViewById(R.id.btn1);
-        Button btnn2 =findViewById(R.id.btn2);
 
-        btnn1.setOnClickListener(v -> replaceFragment(new FragmMess1()));
-        btnn2.setOnClickListener(v -> replaceFragment(new FragmMess2()));
+
+
+
+//        Button btnn1 =findViewById(R.id.btn1);
+//        Button btnn2 =findViewById(R.id.btn2);
+//
+//        btnn1.setOnClickListener(v -> replaceFragment(new FragmMess1()));
+//        btnn2.setOnClickListener(v -> replaceFragment(new FragmMess2()));
 
 
 
@@ -130,13 +183,20 @@ public class MainActivity extends AppCompatActivity {
 //            }
 //        });
 
-private void replaceFragment(Fragment fragment) {
-    getSupportFragmentManager().beginTransaction()
-            .replace(R.id.fragmentContainerView2, fragment)
-            .addToBackStack(null)
-            .commit();
+
+
+
+
+//private void replaceFragment(Fragment fragment) {
+//    getSupportFragmentManager().beginTransaction()
+//            .replace(R.id.fragmentContainerView2, fragment)
+//            .addToBackStack(null)
+//            .commit();
+//}
 }
-}
+
+
+
 
 
 //bw = findViewById(R.id.bw);

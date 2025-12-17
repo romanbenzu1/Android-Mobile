@@ -2,8 +2,45 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/mainLayout"
     android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:orientation="vertical">
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="2dp"
+    android:gravity="center">
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_height="match_parent"
+        android:layout_width="match_parent"
+        >
+
+    </androidx.recyclerview.widget.RecyclerView>
+
+
+
+
+
+
+<!--    <ListView-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="match_parent"-->
+<!--        android:id="@+id/listview"-->
+<!--        android:padding="20dp"-->
+<!--        >-->
+
+<!--    </ListView>-->
+
+
+<!--    <GridView-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="match_parent"-->
+<!--        android:id="@+id/gridview"-->
+<!--        android:numColumns="2"-->
+<!--        android:horizontalSpacing="10dp"-->
+<!--        android:verticalSpacing="10dp">-->
+
+<!--    </GridView>-->
+
+
 
     <!--    <Button-->
     <!--        android:id="@+id/button"-->
@@ -54,26 +91,26 @@
     <!--        android:layout_height="wrap_content"-->
     <!--        android:text="Change"-->
     <!--        android:onClick="openSecondActivity"/>-->
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:orientation="horizontal">
+<!--    <LinearLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="match_parent"-->
+<!--        android:orientation="horizontal">-->
 
-        <Button
-            android:id="@+id/btn1"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:text="Button 1" />
+<!--        <Button-->
+<!--            android:id="@+id/btn1"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_weight="1"-->
+<!--            android:text="Button 1" />-->
 
-        <Button
-            android:id="@+id/btn2"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:text="Button 2" />
+<!--        <Button-->
+<!--            android:id="@+id/btn2"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_weight="1"-->
+<!--            android:text="Button 2" />-->
 
-    </LinearLayout>
+<!--    </LinearLayout>-->
 
     <!--    <TextView-->
     <!--        android:layout_width="wrap_content"-->
@@ -81,17 +118,17 @@
     <!--        android:textSize="20sp"-->
     <!--        />-->
 
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="682dp"
-        android:orientation="vertical">
+<!--    <LinearLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="682dp"-->
+<!--        android:orientation="vertical">-->
 
-        <androidx.fragment.app.FragmentContainerView
-            android:id="@+id/fragmentContainerView2"
-            android:name="com.example.mobileprogramming.FragmMess1"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent" />
-    </LinearLayout>
+<!--        <androidx.fragment.app.FragmentContainerView-->
+<!--            android:id="@+id/fragmentContainerView2"-->
+<!--            android:name="com.example.mobileprogramming.FragmMess1"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="match_parent" />-->
+<!--    </LinearLayout>-->
 
 <!--    <FrameLayout-->
 <!--        android:id="@+id/fragmentContainer"-->
